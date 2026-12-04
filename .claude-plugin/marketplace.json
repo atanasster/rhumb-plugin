@@ -1,0 +1,15 @@
+{
+  "name": "rhumb",
+  "description": "Which AI model to call on the providers you have, and what an agent connects for each system it uses, from Rhumb's daily catalog.",
+  "owner": {
+    "name": "Nanner Tech",
+    "url": "https://rhumbdata.com"
+  },
+  "plugins": [
+    {
+      "name": "rhumb",
+      "source": "./",
+      "description": "Which AI model to call on the providers you have, and what an agent connects for each system it uses, from Rhumb's daily catalog."
+    }
+  ]
+}

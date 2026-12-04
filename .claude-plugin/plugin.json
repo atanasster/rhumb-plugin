@@ -1,0 +1,20 @@
+{
+  "name": "rhumb",
+  "version": "1.7.0",
+  "description": "Which AI model to call on the providers you have, and what an agent connects for each system it uses, from Rhumb's daily catalog.",
+  "author": {
+    "name": "Nanner Tech",
+    "url": "https://rhumbdata.com"
+  },
+  "homepage": "https://rhumbdata.com/docs/agents",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://rhumbdata.com/legal/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "models",
+    "llm",
+    "pricing",
+    "mcp",
+    "agents"
+  ]
+}

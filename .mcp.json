@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rhumb": {
+      "type": "http",
+      "url": "https://rhumbdata.com/v1/mcp"
+    }
+  }
+}
