@@ -9,6 +9,9 @@
   "homepage": "https://rhumbdata.com/docs/agents",
   "license": "MIT",
   "privacyPolicyUrl": "https://rhumbdata.com/legal/privacy",
+  "termsOfServiceUrl": "https://rhumbdata.com/legal/terms",
+  "supportUrl": "https://rhumbdata.com/contact",
+  "repository": "https://github.com/atanasster/rhumb-plugin",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
     "models",
