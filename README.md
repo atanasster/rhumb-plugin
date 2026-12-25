@@ -1,15 +1,15 @@
-# Rhumb for Claude Code
+# Rhumb
 
 Rhumb answers two questions an agent asks while it builds: which AI model to call on the providers you already have (with the provider's own model id, today's price and the reason), and what an agent should connect for each system it works with (that system's own MCP server or command-line tool). It answers from catalogs refreshed every day at [rhumbdata.com](https://rhumbdata.com).
 
-This plugin holds:
+This plugin, for Claude Code and Google Antigravity, holds:
 
-- the `rhumb` skill, which tells Claude when to ask Rhumb and what to send;
+- the `rhumb` skill, which tells your agent when to ask Rhumb and what to send;
 - the Rhumb MCP server (`https://rhumbdata.com/v1/mcp`).
 
 ## Using it
 
-The plugin connects the server by itself, and no key is needed to try it: without one the server answers 20 tool calls a day from your address, every tool but `plan`. For more, and `plan`, get a free key at https://rhumbdata.com/sign-up; https://rhumbdata.com/docs/agents says how to connect with it, in Claude Code and in other clients.
+The plugin connects the server by itself, and no key is needed to try it: without one the server answers 20 tool calls a day from your address, every tool but `plan`. For more, and `plan`, get a free key at https://rhumbdata.com/sign-up; https://rhumbdata.com/docs/agents says how to connect with it.
 
 ## What it sends
 

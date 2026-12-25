@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rhumb": {
+      "serverUrl": "https://rhumbdata.com/v1/mcp"
+    }
+  }
+}

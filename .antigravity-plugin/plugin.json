@@ -1,0 +1,26 @@
+{
+  "name": "rhumb",
+  "displayName": "Rhumb",
+  "version": "1.7.0",
+  "description": "Which AI model to call on the providers you have, and what an agent connects for each system it uses, with today's prices, ids and reasons.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which model should I use to read receipts, on the providers this project has?",
+    "What should my agent connect to for Linear, GitHub and Postgres?",
+    "Is any model or MCP server this project uses retiring or changed?"
+  ],
+  "author": {
+    "name": "Nanner Tech",
+    "url": "https://rhumbdata.com"
+  },
+  "homepage": "https://rhumbdata.com/docs/agents",
+  "repository": "https://github.com/atanasster/rhumb-plugin",
+  "license": "MIT",
+  "keywords": [
+    "models",
+    "llm",
+    "pricing",
+    "mcp",
+    "agents"
+  ]
+}
