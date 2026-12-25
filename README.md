@@ -7,18 +7,9 @@ This plugin holds:
 - the `rhumb` skill, which tells Claude when to ask Rhumb and what to send;
 - the Rhumb MCP server (`https://rhumbdata.com/v1/mcp`).
 
-## Install
+## Using it
 
-```
-/plugin marketplace add atanasster/rhumb-plugin
-/plugin install rhumb@rhumb
-```
-
-No key is needed to try it: without one the server answers 20 tool calls a day from your address, every tool but `plan`. For more, and `plan`, get a free key at https://rhumbdata.com/sign-up and add the server with it:
-
-```
-claude mcp add --transport http rhumb https://rhumbdata.com/v1/mcp --header "Authorization: Bearer $RHUMB_KEY"
-```
+The plugin connects the server by itself, and no key is needed to try it: without one the server answers 20 tool calls a day from your address, every tool but `plan`. For more, and `plan`, get a free key at https://rhumbdata.com/sign-up; https://rhumbdata.com/docs/agents says how to connect with it, in Claude Code and in other clients.
 
 ## What it sends
 
@@ -26,6 +17,6 @@ Provider and system names, and the needs you state. Never your provider keys, yo
 
 ## About the listings
 
-Rhumb lists MCP servers, skills and products from public records by fixed rules. A listing is not an endorsement, nothing listed was reviewed by Rhumb, and nothing is called safe. Read a server or skill before you install it.
+Rhumb lists MCP servers, skills and products from public records by fixed rules. A listing is not an endorsement, nothing listed was reviewed by Rhumb, and nothing is called safe. Read a server or skill before you use it.
 
 This repository is generated from Rhumb's own; changes to the skill are made there. Docs: https://rhumbdata.com/docs/agents
